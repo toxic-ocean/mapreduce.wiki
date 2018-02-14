@@ -1,5 +1,5 @@
 ## INFSCI 2750 - Mini Project 01
-Yichi Zhang (yiz141@pitt.edu) 
+Yichi Zhang (yiz141@pitt.edu)  
 Quan Zhou (quz3@pitt.edu)
 
 
